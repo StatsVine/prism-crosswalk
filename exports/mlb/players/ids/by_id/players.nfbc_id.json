@@ -1553,7 +1553,7 @@
     "fangraphs_id": "31953",
     "mlbam_id": "683000",
     "nfbc_id": "12552",
-    "sfbb_id": null,
+    "sfbb_id": "corneri01",
     "yahoo_id": "66380"
   },
   "11551": {
@@ -1985,7 +1985,7 @@
     "fangraphs_id": "33357",
     "mlbam_id": "687605",
     "nfbc_id": "12731",
-    "sfbb_id": null,
+    "sfbb_id": "pinckan01",
     "yahoo_id": "63115"
   },
   "12686": {
@@ -3104,6 +3104,15 @@
     "sfbb_id": "kingbr02",
     "yahoo_id": "64014"
   },
+  "11646": {
+    "prism_id": "5zdgwndcdr",
+    "bbref_id": "munozro02",
+    "fangraphs_id": "27407",
+    "mlbam_id": "691548",
+    "nfbc_id": "11646",
+    "sfbb_id": null,
+    "yahoo_id": "62062"
+  },
   "9856": {
     "prism_id": "5zkt200g6r",
     "bbref_id": "castrwi01",
@@ -3337,15 +3346,6 @@
     "nfbc_id": "11075",
     "sfbb_id": "ohopplo01",
     "yahoo_id": "12011"
-  },
-  "11646": {
-    "prism_id": "6e8p1771s4",
-    "bbref_id": "munozro01",
-    "fangraphs_id": "25311",
-    "mlbam_id": "682610",
-    "nfbc_id": "11646",
-    "sfbb_id": "munozro01",
-    "yahoo_id": "12745"
   },
   "12572": {
     "prism_id": "6efthvxn3h",
@@ -4181,7 +4181,7 @@
     "fangraphs_id": "31663",
     "mlbam_id": "690279",
     "nfbc_id": "12747",
-    "sfbb_id": null,
+    "sfbb_id": "adamsma02",
     "yahoo_id": "63933"
   },
   "10694": {
@@ -4883,7 +4883,7 @@
     "fangraphs_id": "23055",
     "mlbam_id": "673380",
     "nfbc_id": "11195",
-    "sfbb_id": null,
+    "sfbb_id": "nunezde01",
     "yahoo_id": "11799"
   },
   "10123": {
@@ -5873,7 +5873,7 @@
     "fangraphs_id": "35462",
     "mlbam_id": "800600",
     "nfbc_id": "12736",
-    "sfbb_id": null,
+    "sfbb_id": "kentja01",
     "yahoo_id": "64442"
   },
   "11501": {
@@ -5936,7 +5936,7 @@
     "fangraphs_id": "33502",
     "mlbam_id": "807743",
     "nfbc_id": "12693",
-    "sfbb_id": null,
+    "sfbb_id": "sullise01",
     "yahoo_id": "62808"
   },
   "9175": {
@@ -6404,7 +6404,7 @@
     "fangraphs_id": "30675",
     "mlbam_id": "800325",
     "nfbc_id": "12692",
-    "sfbb_id": null,
+    "sfbb_id": "laralu01",
     "yahoo_id": "60256"
   },
   "12691": {
@@ -7106,7 +7106,7 @@
     "fangraphs_id": "33760",
     "mlbam_id": "683363",
     "nfbc_id": "12742",
-    "sfbb_id": "wilkima02",
+    "sfbb_id": "wilkima01",
     "yahoo_id": "63166"
   },
   "11347": {
@@ -7322,7 +7322,7 @@
     "fangraphs_id": "33225",
     "mlbam_id": "694378",
     "nfbc_id": "12679",
-    "sfbb_id": null,
+    "sfbb_id": "gonzaja01",
     "yahoo_id": "62982"
   },
   "11613": {
@@ -7592,7 +7592,7 @@
     "fangraphs_id": "26468",
     "mlbam_id": "682674",
     "nfbc_id": "12674",
-    "sfbb_id": null,
+    "sfbb_id": "bericvi01",
     "yahoo_id": "62090"
   },
   "12009": {
@@ -7918,6 +7918,15 @@
     "nfbc_id": "11439",
     "sfbb_id": "lawlajo01",
     "yahoo_id": "12355"
+  },
+  "12778": {
+    "prism_id": "fvdkg1m290",
+    "bbref_id": null,
+    "fangraphs_id": "sa3025333",
+    "mlbam_id": "696486",
+    "nfbc_id": "12778",
+    "sfbb_id": "tibbsjai01",
+    "yahoo_id": "65020"
   },
   "12270": {
     "prism_id": "fw8spljj6w",
@@ -9653,7 +9662,7 @@
     "fangraphs_id": "33027",
     "mlbam_id": "703725",
     "nfbc_id": "12638",
-    "sfbb_id": null,
+    "sfbb_id": "gastelu01",
     "yahoo_id": "64918"
   },
   "11895": {
@@ -10256,7 +10265,7 @@
     "fangraphs_id": "33323",
     "mlbam_id": "807727",
     "nfbc_id": "12677",
-    "sfbb_id": null,
+    "sfbb_id": "mcadoch01",
     "yahoo_id": "64134"
   },
   "10819": {
@@ -10895,7 +10904,7 @@
     "fangraphs_id": "31853",
     "mlbam_id": "687309",
     "nfbc_id": "12575",
-    "sfbb_id": null,
+    "sfbb_id": "hjerpco01",
     "yahoo_id": "60395"
   },
   "10280": {
@@ -11408,7 +11417,7 @@
     "fangraphs_id": "27931",
     "mlbam_id": "690984",
     "nfbc_id": "12275",
-    "sfbb_id": null,
+    "sfbb_id": "halpipe01",
     "yahoo_id": "12404"
   },
   "8481": {
@@ -11921,7 +11930,7 @@
     "fangraphs_id": "22622",
     "mlbam_id": "672442",
     "nfbc_id": "12671",
-    "sfbb_id": null,
+    "sfbb_id": "cruzyo01",
     "yahoo_id": "63444"
   },
   "12522": {
@@ -15398,6 +15407,15 @@
     "sfbb_id": "varlagu01",
     "yahoo_id": "12772"
   },
+  "12766": {
+    "prism_id": "wpx3rfjpyw",
+    "bbref_id": null,
+    "fangraphs_id": "sa3021845",
+    "mlbam_id": "808265",
+    "nfbc_id": "12766",
+    "sfbb_id": "ariasfr01",
+    "yahoo_id": "63537"
+  },
   "10531": {
     "prism_id": "wqhnl9yh00",
     "bbref_id": "rogerja03",
@@ -15674,7 +15692,7 @@
     "fangraphs_id": "33380",
     "mlbam_id": "701852",
     "nfbc_id": "12701",
-    "sfbb_id": null,
+    "sfbb_id": "cavandr01",
     "yahoo_id": "67007"
   },
   "12584": {
@@ -16079,7 +16097,7 @@
     "fangraphs_id": "30061",
     "mlbam_id": "702021",
     "nfbc_id": "11957",
-    "sfbb_id": null,
+    "sfbb_id": "dionwi01",
     "yahoo_id": "63555"
   },
   "9448": {
@@ -16187,7 +16205,7 @@
     "fangraphs_id": "33785",
     "mlbam_id": "694795",
     "nfbc_id": "12662",
-    "sfbb_id": null,
+    "sfbb_id": "eknesjo01",
     "yahoo_id": "62835"
   },
   "10681": {

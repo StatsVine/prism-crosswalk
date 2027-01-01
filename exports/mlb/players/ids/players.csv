@@ -171,7 +171,7 @@ prism_id,last_name,first_name,middle_name,birth_year,birth_month,birth_day,bbref
 2xh27p39z4,,,,,,,pilkiko01,21453,663455,11386,pilkiko01,11307
 2xsqz44be0,,,,,,,hannebr01,26097,690440,12719,,61826
 2xw5y9y8q8,,,,,,,keasclu01,33321,807712,12228,keasclu01,63023
-2xz68mscpr,,,,,,,corneri01,31953,683000,12552,,66380
+2xz68mscpr,,,,,,,corneri01,31953,683000,12552,corneri01,66380
 2ymf23xyqm,,,,,,,kellyza01,20349,677161,11551,kellyza01,12686
 2yqfzwe0zr,,,,,,,montgjo01,16511,656756,9646,montgjo01,10660
 2yxefdg1w8,,,,,,,anderju01,16201,605121,10023,anderju01,11002
@@ -219,7 +219,7 @@ prism_id,last_name,first_name,middle_name,birth_year,birth_month,birth_day,bbref
 3qvdkkrclm,,,,,,,abreubr01,16609,650556,10381,abreubr01,11208
 3rhmw5rlth,,,,,,,keirsda01,24496,680577,10388,,61672
 3sq3kpl9qh,,,,,,,johnsda07,19643,669288,10175,johnsda07,10965
-3steccxs2r,,,,,,,pinckan01,33357,687605,12731,,63115
+3steccxs2r,,,,,,,pinckan01,33357,687605,12731,pinckan01,63115
 3tqw8ssj50,,,,,,,morrika01,33787,695034,12686,morrika01,62752
 3tvkkt8z3r,,,,,,,henriro01,24094,678692,11371,henriro01,12328
 3v89652yh4,,,,,,,messipa01,31986,800048,12215,messipa01,60042
@@ -344,7 +344,7 @@ prism_id,last_name,first_name,middle_name,birth_year,birth_month,birth_day,bbref
 5yglslg8ch,,,,,,,galleza01,19291,668678,9944,galleza01,11116
 5ysnhc6tqr,,,,,,,hamilia01,19261,641656,10087,hamilia01,11142
 5yv9vh04j0,,,,,,,kingbr02,25890,687911,12111,kingbr02,64014
-5zdgwndcdr,,,,,,,munozro02,27407,691548,,,62062
+5zdgwndcdr,,,,,,,munozro02,27407,691548,11646,,62062
 5zkt200g6r,,,,,,,castrwi01,17338,650489,9856,castrwi01,10868
 60nfk117ld,,,,,,,williga01,30122,668909,11590,williga01,12401
 60qest05km,,,,,,,waltean01,33834,689958,12182,,62751
@@ -371,7 +371,7 @@ prism_id,last_name,first_name,middle_name,birth_year,birth_month,birth_day,bbref
 6ctv9rwc0h,,,,,,,cortene01,17874,641482,9934,cortene01,10970
 6cz649p410,,,,,,,vaneycj01,27568,669310,12714,vaneycj01,12180
 6djdwrtbn4,,,,,,,ohopplo01,24729,681351,11075,ohopplo01,12011
-6e8p1771s4,,,,,,,munozro01,25311,682610,11646,munozro01,12745
+6e8p1771s4,,,,,,,munozro01,25311,682610,,munozro01,12745
 6efthvxn3h,,,,,,,,sa3018174,800018,12572,,60732
 6fqqtx8y1m,,,,,,,yeaned01,24248,678868,12711,,12168
 6g1b7rkfzm,,,,,,,walkery01,20423,676254,11794,walkery01,61627
@@ -464,7 +464,7 @@ prism_id,last_name,first_name,middle_name,birth_year,birth_month,birth_day,bbref
 7s661hv5l4,,,,,,,marteke01,13613,606466,9112,marteke01,10036
 7ske3c9drm,,,,,,,churcna01,31357,701675,12444,churcna01,61887
 7v4vcstgt4,,,,,,,farmeky01,14813,571657,9537,farmeky01,10775
-7vbeg620n0,,,,,,,adamsma02,31663,690279,12747,,63933
+7vbeg620n0,,,,,,,adamsma02,31663,690279,12747,adamsma02,63933
 7vn4hl700r,,,,,,,kayan01,20387,641743,10694,kayan01,10538
 7vykclmzer,,,,,,,walkech02,13419,572233,8924,walkech02,9846
 7vzzg2sq50,,,,,,,matthbr01,33280,694728,12355,matthbr01,62798
@@ -543,7 +543,7 @@ prism_id,last_name,first_name,middle_name,birth_year,birth_month,birth_day,bbref
 925p630flh,,,,,,,marchra01,21646,665561,11064,marchra01,11813
 925t712m1d,,,,,,,weathry01,23796,677960,10325,weathry01,11379
 93lb9yepd4,,,,,,,naylobo01,21865,666310,10143,naylobo01,11296
-93zxsflym4,,,,,,,nunezde01,23055,673380,11195,,11799
+93zxsflym4,,,,,,,nunezde01,23055,673380,11195,nunezde01,11799
 94ds4mmst0,,,,,,,morejad01,20039,670970,10123,morejad01,10574
 94fywyv5m8,,,,,,,harriky01,27758,690986,11597,harriky01,12175
 94h84hsp2d,,,,,,,abnerph01,33821,691769,12465,,63171
@@ -653,14 +653,14 @@ bqpk6wnx7m,,,,,,,teodobr01,29524,669326,12178,teodobr01,61559
 bqxpmr0zv0,,,,,,,anderka01,37238,807739,12483,anderka01,65729
 br864lsvrw,,,,,,,ragsdca01,27508,685068,12282,,64815
 brj5cx1bj4,,,,,,,eldribr01,33390,805811,12202,eldribr01,62957
-brnj2dtv74,,,,,,,kentja01,35462,800600,12736,,64442
+brnj2dtv74,,,,,,,kentja01,35462,800600,12736,kentja01,64442
 brt3mhm03w,,,,,,,sosale01,22896,672820,11501,sosale01,12420
 brtq8bwew8,,,,,,,,sa3025257,809707,12189,condoch01,64310
 brxhzsnrnd,,,,,,,gagema01,17381,657424,11488,gagema01,12631
 bsfcxsnw2d,,,,,,,benneja01,31959,687562,12543,benneja01,60541
 bsfecj7edh,,,,,,,junkja01,23301,676083,11280,junkja01,12263
 bt46pf2124,,,,,,,brattmi01,30003,683352,12512,brattmi01,60430
-btvd4c8db8,,,,,,,sullise01,33502,807743,12693,,62808
+btvd4c8db8,,,,,,,sullise01,33502,807743,12693,sullise01,62808
 bvjp7t1j6d,,,,,,,housead01,12718,605288,9175,housead01,10098
 bvr9zw8j0w,,,,,,,mecklwa01,31490,685133,11842,mecklwa01,61844
 bw57gy1z54,,,,,,,delosen01,18403,660853,10058,delosen01,11064
@@ -712,7 +712,7 @@ ct6t0kdkqw,,,,,,,wrighky01,19665,657140,10093,wrighky01,10847
 ct9yg460sd,,,,,,,mullice01,17929,656775,10072,mullice01,10849
 ctc6rvcj8m,,,,,,,leahyky01,24763,681517,11822,leahyky01,61601
 cw9rj8t68w,,,,,,,andujmi01,15878,609280,9523,andujmi01,10544
-cwc91qnkvw,,,,,,,laralu01,30675,800325,12692,,60256
+cwc91qnkvw,,,,,,,laralu01,30675,800325,12692,laralu01,60256
 cwktxbnckr,,,,,,,kellyan02,25611,681520,12691,,11788
 cx29dlq8wr,,,,,,,misiean01,18152,664948,10875,,11990
 cyy7nhrbeh,,,,,,,pegueel01,21652,665625,11267,,12254
@@ -790,7 +790,7 @@ dxvlk7lb44,,,,,,,meylu01,25620,682825,12286,meylu01,64812
 dxwn2k4mt4,,,,,,,diazya01,16578,650490,9639,diazya01,10465
 dy3pw4b0sm,,,,,,,julksco01,20311,667452,11604,julksco01,60199
 dz7v37m92r,,,,,,,meadopa01,23800,678009,10307,meadopa01,11310
-e14rhb5894,,,,,,,wilkima02,33760,683363,12742,wilkima02,63166
+e14rhb5894,,,,,,,wilkima02,33760,683363,12742,wilkima01,63166
 e1kqp3hy7h,,,,,,,davisno01,25862,663562,11347,,12321
 e34kxtx4xr,,,,,,,tongjo01,32157,804636,12344,tongjo01,64978
 e4qy052bpm,,,,,,,rushida01,31382,687221,12190,rushida01,60232
@@ -814,7 +814,7 @@ eer7yv45l4,,,,,,,austity01,11850,592122,8686,austity01,9603
 ef1ltv3nb4,,,,,,,keplema01,12144,596146,9172,keplema01,10095
 efvpynkftr,,,,,,,finneky01,15009,640448,10792,finneky01,11709
 eg6mz5d1f4,,,,,,,sweentr01,29575,700242,12155,sweentr01,12494
-egzgk59fk0,,,,,,,gonzaja01,33225,694378,12679,,62982
+egzgk59fk0,,,,,,,gonzaja01,33225,694378,12679,gonzaja01,62982
 ehhk108kkr,,,,,,,mclaima01,29695,680574,11613,mclaima01,12390
 ehpg9kze6h,,,,,,,bichebo01,19612,666182,9820,bichebo01,10766
 ehs6g1yh3w,,,,,,,holtoty01,26231,663947,11459,holtoty01,12606
@@ -845,7 +845,7 @@ f13mk75dj8,,,,,,,kurtzni01,35110,701762,12222,kurtzni01,64313
 f22cd935p0,,,,,,,pearsna01,20160,663878,10295,pearsna01,10960
 f2gmtwtcfd,,,,,,,,sa3020259,687288,,,63804
 f2lwprp9mh,,,,,,,civalaa01,19479,650644,10640,civalaa01,10869
-f2stwjz9jm,,,,,,,bericvi01,26468,682674,12674,,62090
+f2stwjz9jm,,,,,,,bericvi01,26468,682674,12674,bericvi01,62090
 f3j0jjt2rw,,,,,,,kolekst01,21487,663568,12009,kolekst01,60645
 f47m78kmmd,,,,,,,mayzati01,15042,641835,9339,mayzati01,10787
 f4kgvg1bfr,,,,,,,janseda01,16535,643376,9795,janseda01,10959
@@ -883,7 +883,7 @@ fr4d588e20,,,,,,,harvehu01,15507,640451,8633,harvehu01,9547
 frcyhvvbgd,,,,,,,dovalca01,21992,666808,11105,dovalca01,11536
 fs24mvl950,,,,,,,wagueja01,18318,621097,10495,wagueja01,11248
 fsv3t6tq7m,,,,,,,lawlajo01,29976,691783,11439,lawlajo01,12355
-fvdkg1m290,,,,,,,,sa3025333,696486,,tibbsjai01,65020
+fvdkg1m290,,,,,,,,sa3025333,696486,12778,tibbsjai01,65020
 fw8spljj6w,,,,,,,lugoma01,25980,683090,12270,lugoma01,11737
 fwb7kbrq08,,,,,,,langfwy01,33333,694671,11881,langfwy01,62973
 fx7zd1yet4,,,,,,,delacbr01,19600,650559,11247,delacbr01,12236
@@ -1076,7 +1076,7 @@ k0kzm1sfgm,,,,,,,kellebr01,15734,641745,9936,kellebr01,10418
 k0rgcgce90,,,,,,,rodriju01,23697,677594,10260,rodriju01,11384
 k0x9x9ysjh,,,,,,,adamstr01,30180,701519,12284,,64814
 k19gded898,,,,,,,schrejo01,20020,670167,9986,schrejo01,11634
-k1gswylzsw,,,,,,,gastelu01,33027,703725,12638,,64918
+k1gswylzsw,,,,,,,gastelu01,33027,703725,12638,gastelu01,64918
 k2tg2qkgf4,,,,,,,saggeth01,27883,695336,11895,saggeth01,60431
 k2y9l8tcjh,,,,,,,britoju02,26693,682877,11773,britoju02,12734
 k2zysdk4bw,,,,,,,carraca01,6632,471911,7183,carraca01,8185
@@ -1143,7 +1143,7 @@ l1wdwyn0t0,,,,,,,garzaju01,19784,621057,11228,,12217
 l2hvnkt1s8,,,,,,,rodried05,13164,593958,8632,rodried05,9546
 l41bvk2v7w,,,,,,,hendrli01,3548,521230,8170,hendrli01,9057
 l4hjmsybp8,,,,,,,candeje01,13621,600869,9264,candeje01,10328
-l4ww1hclj0,,,,,,,mcadoch01,33323,807727,12677,,64134
+l4ww1hclj0,,,,,,,mcadoch01,33323,807727,12677,mcadoch01,64134
 l51w2xw8qw,,,,,,,gilbety01,17964,656457,10819,gilbety01,12242
 l5b60v8r74,,,,,,,simslu01,13470,608371,8630,simslu01,9544
 l6r0c2znqr,,,,,,,effrosc01,18384,664123,11273,effrosc01,12258
@@ -1214,7 +1214,7 @@ m6btwlx46m,,,,,,,siskev01,24995,681895,12239,,60569
 m6mxzczycm,,,,,,,,sa3004006,673662,12530,,65390
 m6nm0n0zyw,,,,,,,helmami01,24605,680737,10608,helmami01,60276
 m7t494bs3d,,,,,,,burkebr01,17968,656271,10483,burkebr01,11241
-m8200dd3qd,,,,,,,hjerpco01,31853,687309,12575,,60395
+m8200dd3qd,,,,,,,hjerpco01,31853,687309,12575,hjerpco01,60395
 m9cp932gqh,,,,,,,medinlu02,21649,665622,10280,medinlu02,11354
 m9dcywnyrm,,,,,,,englitr01,26148,663536,12424,englitr01,61859
 m9fmv682yw,,,,,,,whiteto01,35107,695720,12639,whiteto01,64325
@@ -1271,7 +1271,7 @@ n1k5x0snm4,,,,,,,baderha01,18030,664056,9710,baderha01,10591
 n1xyrsmz2m,,,,,,,desclan01,13050,543101,8786,desclan01,9703
 n2pgdkklxm,,,,,,,willilu01,19931,663897,11017,willilu01,12207
 n49r8t805d,,,,,,,nastrni01,29833,680897,11900,nastrni01,60233
-n4bgm3y58m,,,,,,,halpipe01,27931,690984,12275,,12404
+n4bgm3y58m,,,,,,,halpipe01,27931,690984,12275,halpipe01,12404
 n4p7pn0prr,,,,,,,brasiry01,5615,518489,8481,brasiry01,9388
 n57f3htvtd,,,,,,,veenza01,27770,691728,11331,veenza01,12133
 n5w4wsqyvw,,,,,,,tidwebl01,31701,694918,12392,tidwebl01,60280
@@ -1328,7 +1328,7 @@ p40y9cnj2m,,,,,,,winnco01,22113,668390,10167,winnco01,11404
 p4y1zfv91r,,,,,,,wheelza01,10310,554430,8235,wheelza01,9124
 p56vtymyj8,,,,,,,ozunama01,10324,542303,8478,ozunama01,9385
 p5glmrbbg4,,,,,,,bassich01,12304,605135,8879,bassich01,9799
-p5ryrxqv3r,,,,,,,cruzyo01,22622,672442,12671,,63444
+p5ryrxqv3r,,,,,,,cruzyo01,22622,672442,12671,cruzyo01,63444
 p6ckjkgc9r,,,,,,,perezju03,23989,678577,12522,perezju02,12164
 p6cy0rtegh,,,,,,,leeju01,33824,808982,11903,leeju01,63494
 p7eqnn120m,,,,,,,blackma01,30171,696131,11888,blackma01,60647
@@ -1716,7 +1716,7 @@ wmwbtz4hsh,,,,,,,troyto01,33279,694371,12595,troyto01,62985
 wn4jx5ydrm,,,,,,,urenajo01,11589,570632,9010,urenajo01,9931
 wnp1zzbh5d,,,,,,,kentza01,25703,687849,11714,,12724
 wphtzfkekh,,,,,,,varlagu01,24737,681402,11731,varlagu01,12772
-wpx3rfjpyw,,,,,,,,sa3021845,808265,,ariasfr01,63537
+wpx3rfjpyw,,,,,,,,sa3021845,808265,12766,ariasfr01,63537
 wqhnl9yh00,,,,,,,rogerja03,19452,668670,10531,rogerja03,10900
 wr7lpzxfhh,,,,,,,phillev01,17734,623465,9635,phillev01,11052
 wrl4gf5glr,,,,,,,jungjo01,26299,673962,10980,jungjo01,11850
@@ -1747,7 +1747,7 @@ x762qn0bv0,,,,,,,martiju01,24453,679885,11666,martiju01,12750
 x7bb7sxmp8,,,,,,,hergeke01,15369,643361,11539,,12675
 x9nkx4w9d8,,,,,,,sandopa02,19447,663776,10308,sandopa02,11478
 x9q32gsp1w,,,,,,,mayerma01,29668,691785,11934,mayerma01,12375
-xb06c3r82d,,,,,,,cavandr01,33380,701852,12701,,67007
+xb06c3r82d,,,,,,,cavandr01,33380,701852,12701,cavandr01,67007
 xb25b5sxkr,,,,,,,arroyed01,29957,695490,12584,arroyed01,12534
 xc711fcqhr,,,,,,,blewesc01,16427,656240,10452,,10488
 xdq569r02m,,,,,,,garciju01,22362,670062,12699,,63754
@@ -1792,7 +1792,7 @@ xygds7yq9h,,,,,,,johnsiv01,27593,671155,12704,,11749
 xymfpjbmpr,,,,,,,berrost01,22766,672642,12113,berrost01,61812
 xyp3npyz3h,,,,,,,ramirer02,10314,541640,8242,ramirer02,9135
 xz3n8tlv3r,,,,,,,higgipj01,18433,664731,10917,higgipj01,11949
-y121nvx72m,,,,,,,dionwi01,30061,702021,11957,,63555
+y121nvx72m,,,,,,,dionwi01,30061,702021,11957,dionwi01,63555
 y1mnd23nd4,,,,,,,peralwa01,14295,593974,9448,peralwa01,10391
 y1qpdg5t34,,,,,,,sabroer01,24978,681870,12167,sabroer01,63091
 y218njyfh4,,,,,,,owensty01,26030,687074,12295,,63527
@@ -1804,7 +1804,7 @@ y2t10fr51r,,,,,,,schwaky01,16478,656941,8940,schwaky01,9861
 y3jwgys4xd,,,,,,,riverem01,19890,656896,11231,riverem01,11473
 y44lddnx8r,,,,,,,gombeau01,16561,596295,9847,gombeau01,11006
 y49yq74y4m,,,,,,,vavrate01,24400,679631,10429,vavrate01,11303
-y5cwfd55f8,,,,,,,eknesjo01,33785,694795,12662,,62835
+y5cwfd55f8,,,,,,,eknesjo01,33785,694795,12662,eknesjo01,62835
 y5qcrfhv1m,,,,,,,bednada01,19569,670280,10681,bednada01,11645
 y6re58sg4r,,,,,,,azocajo01,18821,640492,11446,azocajo01,10476
 y7461vzl5w,,,,,,,mathequ01,33851,687273,12192,mathequ01,62874
