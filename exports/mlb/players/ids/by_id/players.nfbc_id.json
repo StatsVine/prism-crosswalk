@@ -3104,15 +3104,6 @@
     "sfbb_id": "kingbr02",
     "yahoo_id": "64014"
   },
-  "11646": {
-    "prism_id": "5zdgwndcdr",
-    "bbref_id": "munozro02",
-    "fangraphs_id": "27407",
-    "mlbam_id": "691548",
-    "nfbc_id": "11646",
-    "sfbb_id": null,
-    "yahoo_id": "62062"
-  },
   "9856": {
     "prism_id": "5zkt200g6r",
     "bbref_id": "castrwi01",
@@ -3346,6 +3337,15 @@
     "nfbc_id": "11075",
     "sfbb_id": "ohopplo01",
     "yahoo_id": "12011"
+  },
+  "11646": {
+    "prism_id": "6e8p1771s4",
+    "bbref_id": "munozro01",
+    "fangraphs_id": "25311",
+    "mlbam_id": "682610",
+    "nfbc_id": "11646",
+    "sfbb_id": "munozro01",
+    "yahoo_id": "12745"
   },
   "12572": {
     "prism_id": "6efthvxn3h",
@@ -7106,7 +7106,7 @@
     "fangraphs_id": "33760",
     "mlbam_id": "683363",
     "nfbc_id": "12742",
-    "sfbb_id": "wilkima01",
+    "sfbb_id": "wilkima02",
     "yahoo_id": "63166"
   },
   "11347": {
@@ -15414,7 +15414,7 @@
     "mlbam_id": "808265",
     "nfbc_id": "12766",
     "sfbb_id": "ariasfr01",
-    "yahoo_id": "63537"
+    "yahoo_id": "63646"
   },
   "10531": {
     "prism_id": "wqhnl9yh00",

@@ -5185,7 +5185,7 @@
     "bbref_id": "munozro02",
     "fangraphs_id": "27407",
     "mlbam_id": "691548",
-    "nfbc_id": "11646",
+    "nfbc_id": null,
     "sfbb_id": null,
     "yahoo_id": "62062"
   },
@@ -5590,7 +5590,7 @@
     "bbref_id": "munozro01",
     "fangraphs_id": "25311",
     "mlbam_id": "682610",
-    "nfbc_id": null,
+    "nfbc_id": "11646",
     "sfbb_id": "munozro01",
     "yahoo_id": "12745"
   },
@@ -11876,7 +11876,7 @@
     "fangraphs_id": "33760",
     "mlbam_id": "683363",
     "nfbc_id": "12742",
-    "sfbb_id": "wilkima01",
+    "sfbb_id": "wilkima02",
     "yahoo_id": "63166"
   },
   "25862": {
@@ -25767,7 +25767,7 @@
     "mlbam_id": "808265",
     "nfbc_id": "12766",
     "sfbb_id": "ariasfr01",
-    "yahoo_id": "63537"
+    "yahoo_id": "63646"
   },
   "19452": {
     "prism_id": "wqhnl9yh00",
